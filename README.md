@@ -10,7 +10,7 @@ También construyo las herramientas que mi trabajo necesita, con apoyo de IA. Au
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
-| **[Calculadora API](https://willyto3.github.io/calculadora-api/)**<br>[código](https://github.com/willyto3/calculadora-api) | App de estudio para web y Android: gravedad API, densidad en línea, VCF y conversiones de masa y volumen, según ASTM D1298 y API MPMS 11.1 y 11.5. En español, inglés y portugués. | Rust, Dioxus |
+| **[Calculadora API](https://willyto3.github.io/calculadora-api/)**<br>[código](https://github.com/willyto3/calculadora-api) | App de estudio en la web con diez calculadoras: gravedad API, VCF, densidad en línea, conversiones, tanques, agua y etanol, medidor, probador, estadística y medición marina, según ASTM D1298 y API MPMS 11, 12, 13 y 17. La versión para Android, en preparación, trae gravedad API y VCF. En español, inglés y portugués. | Rust, Dioxus |
 | **Gestión metrológica de laboratorio**<br>repo privado | Sistema en desarrollo para Sabana Resources: calibraciones, confirmación metrológica, % de agua, factor Karl Fischer y registro de auditoría. Más de 2.000 commits desde marzo de 2026. | Python, FastAPI, React |
 | **Análisis de medidores de flujo**<br>repo privado | En desarrollo para Sabana Resources: lectura de certificados de calibración en PDF, cartas de control del factor del medidor e intervalo de recalibración según OIML D 10. | Python, Pandas |
 | **HEDA**<br>en preparación | Mi proyecto de grado, escrito de nuevo: programa de estudio para diseñar intercambiadores de calor paso a paso. | Rust, Dioxus |
@@ -23,4 +23,4 @@ También construyo las herramientas que mi trabajo necesita, con apoyo de IA. Au
 
 ## In English
 
-Chemical engineer with a master's in Project Management and over 18 years in the hydrocarbon sector, working on measurement, fiscal metering and custody transfer. I build the tools my work needs, with the help of AI: a crude oil calculator in Rust and laboratory metrology systems in Python.
+Chemical engineer with a master's in Project Management and over 18 years in the hydrocarbon sector, working on measurement, fiscal metering and custody transfer. I build the tools my work needs, with the help of AI: a liquid hydrocarbon measurement calculator in Rust and laboratory metrology systems in Python.
